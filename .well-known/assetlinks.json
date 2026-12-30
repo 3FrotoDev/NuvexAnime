@@ -1,1 +1,16 @@
 
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "xyz.nuvexanime.app",
+      "sha256_cert_fingerprints": [
+        "5E:A2:A8:EC:76:39:A8:9B:A1:38:BF:39:BB:34:50:D0:87:D5:8D:12:77:3C:67:43:78:48:6E:BA:5E:77:17:8A"
+      ]
+    }
+  }
+]
